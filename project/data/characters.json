@@ -1,0 +1,25 @@
+{
+  "characters": [
+    {
+      "name": "Leon S. Kennedy",
+      "affiliation": "D.S.O.",
+      "role": "Special Agent",
+      "status": "Alive",
+      "photo": "https://i.pinimg.com/736x/c1/22/32/c1223208bb7acf4b42e31347a3d3ef0c.jpg"
+    },
+    {
+      "name": "Ada Wong",
+      "affiliation": "Unknown",
+      "role": "Mercenary / Spy",
+      "status": "Alive",
+      "photo": "https://i.pinimg.com/736x/e8/f9/2a/e8f92a10ab171c445fc8e3fd36b5810c.jpg"
+    },
+    {
+      "name": "Chris Redfield",
+      "affiliation": "B.S.A.A.",
+      "role": "Captain",
+      "status": "Alive",
+      "photo": "https://i.pinimg.com/1200x/a2/01/e1/a201e12955e431695bda767605a25c53.jpg"
+    }
+  ]
+}
